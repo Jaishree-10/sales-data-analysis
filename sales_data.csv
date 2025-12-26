@@ -1,0 +1,501 @@
+Order Date,Category,Region,Product Name,Sales,Profit
+2023-04-13,Office Supplies,West,Binder,1853.23,1706.15
+2023-09-28,Office Supplies,Central,Printer,1678.26,-235.77
+2023-04-17,Furniture,Central,Monitor,4889.59,1970.69
+2023-03-13,Furniture,Central,Phone,1084.21,608.18
+2023-07-08,Office Supplies,South,Laptop,3496.65,-380.42
+2023-01-21,Technology,West,Monitor,4125.06,-404.95
+2023-04-13,Office Supplies,South,Phone,301.8,1365.52
+2023-05-02,Furniture,South,Binder,3384.89,1147.59
+2023-08-03,Office Supplies,Central,Binder,4762.59,1505.33
+2023-03-29,Furniture,Central,Laptop,708.68,-236.58
+2023-04-10,Office Supplies,East,Chair,4491.48,-411.07
+2023-06-01,Technology,East,Laptop,3014.41,771.45
+2023-05-11,Office Supplies,South,Desk,3121.36,468.99
+2023-05-30,Office Supplies,West,Monitor,3103.43,654.87
+2023-09-15,Furniture,Central,Printer,1564.3,1978.97
+2023-10-21,Furniture,Central,Chair,4682.49,1926.87
+2023-07-11,Furniture,South,Laptop,4742.02,1855.79
+2023-10-04,Office Supplies,East,Phone,3163.99,1459.61
+2023-06-10,Technology,West,Chair,3938.77,387.1
+2023-01-22,Furniture,East,Monitor,3100.06,530.33
+2023-09-10,Furniture,East,Chair,2473.55,874.04
+2023-08-24,Office Supplies,East,Monitor,3338.02,1576.34
+2023-02-18,Furniture,East,Laptop,2809.71,-328.22
+2023-02-28,Technology,Central,Monitor,3027.63,560.74
+2023-06-19,Technology,Central,Chair,3940.78,-293.46
+2023-07-07,Furniture,East,Phone,2456.43,786.64
+2023-09-28,Furniture,West,Binder,299.7,1747.25
+2023-07-09,Office Supplies,South,Chair,903.6,1456.21
+2023-06-24,Technology,West,Monitor,2249.18,69.61
+2023-02-20,Technology,West,Binder,3651.65,1939.98
+2023-02-24,Furniture,West,Monitor,3007.07,1168.38
+2023-09-01,Office Supplies,East,Phone,3286.44,-473.93
+2023-05-11,Technology,Central,Monitor,2448.47,138.53
+2023-05-15,Technology,West,Laptop,3117.14,151.78
+2023-01-21,Office Supplies,East,Printer,1712.19,-326.86
+2023-06-16,Office Supplies,West,Chair,2403.89,1899.57
+2023-10-01,Technology,West,Printer,3746.97,695.64
+2023-03-30,Technology,East,Monitor,4371.98,1739.54
+2023-01-14,Office Supplies,Central,Phone,2224.91,305.54
+2023-08-30,Technology,Central,Chair,313.94,-186.92
+2023-09-22,Furniture,South,Monitor,892.2,685.84
+2023-02-22,Furniture,East,Binder,202.22,-215.11
+2023-04-02,Office Supplies,South,Desk,3300.99,715.04
+2023-09-21,Office Supplies,South,Monitor,1728.34,1800.74
+2023-02-04,Office Supplies,South,Printer,2758.15,801.92
+2023-07-25,Furniture,Central,Chair,2517.06,1041.25
+2023-03-22,Technology,East,Printer,499.48,-108.4
+2023-02-19,Furniture,South,Chair,2075.98,-390.66
+2023-01-02,Technology,East,Monitor,1180.75,-222.98
+2023-02-23,Furniture,East,Laptop,2150.16,996.33
+2023-04-16,Technology,Central,Binder,1097.53,-262.47
+2023-09-17,Furniture,South,Monitor,4218.22,439.98
+2023-07-10,Office Supplies,South,Printer,953.55,875.23
+2023-08-06,Furniture,East,Desk,4807.82,471.63
+2023-02-13,Technology,West,Desk,2137.95,-90.79
+2023-06-11,Furniture,Central,Phone,4246.6,184.48
+2023-07-21,Furniture,Central,Chair,3180.95,1820.79
+2023-09-27,Furniture,Central,Printer,3703.22,1189.96
+2023-09-28,Office Supplies,Central,Phone,3861.85,740.12
+2023-08-03,Furniture,South,Printer,2573.74,-468.21
+2023-09-09,Office Supplies,South,Chair,2762.17,1981.04
+2023-07-09,Office Supplies,West,Monitor,2618.58,1178.64
+2023-10-23,Furniture,Central,Monitor,2981.49,292.31
+2023-08-01,Furniture,Central,Desk,244.03,1698.17
+2023-07-27,Furniture,East,Monitor,2038.02,146.08
+2023-08-25,Technology,South,Monitor,3070.32,860.04
+2023-02-22,Furniture,Central,Laptop,3028.85,1090.18
+2023-10-07,Office Supplies,West,Desk,3985.48,52.66
+2023-08-05,Furniture,West,Phone,3309.55,1945.99
+2023-09-09,Technology,South,Binder,4961.45,1370.48
+2023-07-07,Furniture,West,Laptop,1490.89,894.53
+2023-02-10,Technology,West,Phone,1859.84,-48.51
+2023-06-06,Technology,South,Chair,1980.85,-365.35
+2023-01-15,Furniture,Central,Laptop,2382.48,300.15
+2023-03-06,Office Supplies,Central,Phone,4196.39,1382.97
+2023-01-09,Technology,West,Chair,1255.38,173.33
+2023-05-09,Furniture,West,Desk,3902.4,848.89
+2023-05-16,Furniture,Central,Binder,2086.02,1319.87
+2023-03-04,Office Supplies,South,Chair,3049.09,-230.14
+2023-05-19,Technology,West,Monitor,3199.45,1213.25
+2023-03-22,Technology,East,Printer,1926.96,-270.32
+2023-06-12,Furniture,South,Chair,2611.81,1912.82
+2023-10-16,Furniture,West,Chair,2123.85,720.99
+2023-09-18,Office Supplies,West,Binder,438.75,-123.31
+2023-08-19,Office Supplies,East,Printer,2242.11,355.96
+2023-02-10,Technology,East,Monitor,577.23,533.54
+2023-01-28,Technology,Central,Phone,2084.6,1395.46
+2023-05-15,Furniture,South,Phone,3005.3,1358.56
+2023-07-20,Technology,South,Chair,2939.13,1029.85
+2023-09-25,Office Supplies,Central,Printer,3346.84,-235.17
+2023-02-02,Office Supplies,South,Printer,566.78,-121.08
+2023-02-17,Furniture,South,Monitor,3295.4,-265.61
+2023-03-03,Office Supplies,South,Binder,1629.53,942.93
+2023-08-04,Office Supplies,South,Desk,2055.33,1692.85
+2023-10-20,Office Supplies,South,Phone,4304.13,584.5
+2023-04-09,Office Supplies,East,Binder,144.25,-97.88
+2023-06-21,Furniture,South,Laptop,2983.22,895.11
+2023-08-02,Furniture,East,Phone,3033.7,1529.38
+2023-02-04,Technology,South,Binder,2043.63,1354.28
+2023-08-15,Office Supplies,Central,Phone,1261.44,1703.63
+2023-04-11,Technology,West,Desk,1249.9,194.76
+2023-05-11,Furniture,East,Laptop,4430.18,-15.12
+2023-09-14,Furniture,South,Desk,2265.92,1699.54
+2023-01-05,Furniture,Central,Monitor,1721.36,1143.9
+2023-08-06,Furniture,West,Laptop,2299.01,277.32
+2023-09-12,Furniture,East,Chair,3380.01,1355.87
+2023-10-10,Furniture,West,Binder,814.21,1537.8
+2023-07-26,Furniture,Central,Laptop,2302.23,1037.45
+2023-01-15,Office Supplies,East,Monitor,2980.63,1219.71
+2023-02-11,Technology,West,Monitor,4748.06,438.15
+2023-06-28,Furniture,South,Desk,1337.39,846.74
+2023-03-04,Office Supplies,East,Phone,1860.33,810.4
+2023-08-19,Office Supplies,West,Laptop,1958.86,1620.12
+2023-08-29,Technology,Central,Binder,3067.14,1599.91
+2023-02-21,Furniture,Central,Laptop,1847.99,1581.7
+2023-04-06,Technology,East,Printer,2714.21,-472.42
+2023-08-10,Furniture,West,Phone,3930.77,1373.86
+2023-08-19,Office Supplies,East,Binder,3556.39,1396.69
+2023-08-25,Office Supplies,East,Binder,2287.21,1195.95
+2023-05-23,Office Supplies,West,Chair,4334.66,1390.66
+2023-06-20,Office Supplies,West,Desk,2834.89,1604.93
+2023-01-29,Technology,South,Chair,2745.54,675.8
+2023-02-05,Furniture,West,Binder,267.52,755.13
+2023-01-13,Furniture,Central,Phone,4934.8,-188.21
+2023-06-09,Technology,East,Laptop,702.56,463.44
+2023-07-06,Furniture,East,Laptop,1232.54,1108.41
+2023-08-31,Office Supplies,Central,Phone,353.31,1451.0
+2023-03-27,Furniture,West,Binder,3236.01,43.02
+2023-10-11,Office Supplies,Central,Monitor,1201.04,-155.44
+2023-03-07,Technology,Central,Laptop,982.05,1157.61
+2023-06-19,Furniture,South,Monitor,533.92,-495.3
+2023-02-14,Technology,Central,Laptop,606.21,-54.07
+2023-03-03,Furniture,East,Laptop,2964.89,-427.32
+2023-05-14,Office Supplies,Central,Desk,3472.22,-82.79
+2023-10-11,Technology,East,Desk,2047.16,-46.7
+2023-01-28,Furniture,East,Printer,2451.5,469.18
+2023-04-18,Office Supplies,East,Chair,3461.24,505.82
+2023-02-13,Technology,West,Phone,185.16,1685.66
+2023-10-13,Technology,South,Phone,1683.34,775.27
+2023-05-08,Furniture,East,Phone,4868.18,1308.51
+2023-08-19,Furniture,East,Printer,2942.55,-239.66
+2023-07-09,Furniture,West,Desk,1345.7,63.6
+2023-08-13,Office Supplies,East,Binder,2656.48,1257.36
+2023-10-10,Furniture,Central,Monitor,1779.0,-367.99
+2023-05-01,Technology,Central,Monitor,2708.0,716.49
+2023-04-26,Technology,South,Binder,716.13,998.42
+2023-08-21,Furniture,East,Printer,750.3,1005.36
+2023-09-16,Furniture,West,Binder,803.36,-442.67
+2023-07-17,Technology,Central,Phone,4705.12,305.27
+2023-05-17,Office Supplies,West,Chair,3691.2,1091.23
+2023-06-14,Furniture,West,Laptop,895.67,-127.5
+2023-08-13,Furniture,Central,Monitor,1022.91,1238.54
+2023-08-22,Technology,West,Desk,3681.06,1364.81
+2023-06-21,Furniture,Central,Desk,865.2,1954.92
+2023-06-01,Office Supplies,West,Printer,1249.35,24.6
+2023-06-09,Technology,Central,Desk,4820.4,1562.83
+2023-04-06,Furniture,East,Phone,1351.0,800.74
+2023-08-21,Technology,South,Monitor,3342.0,433.66
+2023-06-29,Furniture,Central,Binder,4895.29,-194.06
+2023-04-23,Furniture,Central,Phone,1934.05,1338.76
+2023-02-21,Furniture,South,Printer,185.83,89.64
+2023-09-25,Office Supplies,Central,Phone,1296.32,428.56
+2023-10-22,Office Supplies,Central,Binder,4171.3,-343.64
+2023-04-23,Technology,West,Chair,4336.58,1503.42
+2023-04-11,Furniture,South,Printer,3865.74,1416.47
+2023-04-23,Furniture,East,Chair,654.24,1334.04
+2023-03-22,Office Supplies,Central,Laptop,3998.0,248.61
+2023-07-06,Furniture,South,Chair,4601.52,-66.3
+2023-04-23,Office Supplies,West,Laptop,3042.99,1093.88
+2023-01-02,Furniture,East,Laptop,4710.29,740.42
+2023-05-10,Technology,South,Chair,4151.51,-54.37
+2023-08-08,Furniture,East,Printer,3368.16,1214.78
+2023-02-23,Furniture,East,Binder,2928.21,1977.82
+2023-08-12,Office Supplies,East,Phone,1808.01,1368.05
+2023-08-13,Furniture,Central,Phone,880.51,1349.97
+2023-05-06,Furniture,Central,Binder,3064.27,1875.78
+2023-05-10,Office Supplies,West,Monitor,1658.75,7.34
+2023-02-22,Technology,West,Monitor,4345.55,913.87
+2023-06-21,Technology,South,Laptop,4967.35,1949.12
+2023-08-06,Office Supplies,West,Laptop,3786.9,-86.76
+2023-06-09,Office Supplies,East,Printer,543.36,1250.63
+2023-07-17,Office Supplies,East,Desk,1514.56,964.53
+2023-09-04,Office Supplies,Central,Chair,634.64,966.2
+2023-07-22,Office Supplies,East,Laptop,3287.51,1244.18
+2023-07-03,Technology,South,Phone,3849.44,1824.04
+2023-05-03,Technology,East,Printer,4635.81,1456.45
+2023-09-12,Office Supplies,East,Chair,2247.04,-359.66
+2023-10-21,Furniture,South,Printer,4516.74,1631.82
+2023-10-07,Office Supplies,West,Chair,4401.67,63.85
+2023-04-08,Furniture,West,Chair,1654.26,442.29
+2023-07-17,Office Supplies,South,Binder,4357.61,654.33
+2023-08-28,Office Supplies,Central,Laptop,1940.79,702.27
+2023-05-24,Technology,East,Printer,1554.66,587.95
+2023-04-07,Furniture,South,Printer,3280.47,1843.38
+2023-07-20,Furniture,East,Binder,1709.07,1265.05
+2023-05-04,Technology,Central,Phone,3188.02,1077.93
+2023-07-06,Technology,East,Phone,3088.18,-375.39
+2023-09-16,Technology,South,Monitor,2860.85,1759.78
+2023-05-28,Technology,East,Laptop,1964.06,1773.48
+2023-09-09,Furniture,West,Laptop,2787.65,1450.53
+2023-05-27,Furniture,Central,Desk,3022.78,-482.43
+2023-05-28,Office Supplies,Central,Binder,2773.87,-356.8
+2023-07-18,Office Supplies,Central,Phone,2277.66,63.06
+2023-05-08,Technology,South,Chair,171.87,-171.63
+2023-02-08,Technology,Central,Printer,2976.6,497.09
+2023-05-09,Technology,West,Laptop,925.38,1806.56
+2023-09-24,Office Supplies,South,Printer,3248.62,680.15
+2023-05-31,Office Supplies,West,Printer,3820.79,-466.49
+2023-10-25,Office Supplies,East,Desk,2552.18,206.86
+2023-04-09,Office Supplies,East,Phone,2757.58,-388.51
+2023-09-20,Office Supplies,East,Laptop,4762.24,-409.28
+2023-09-09,Office Supplies,East,Printer,4251.12,189.3
+2023-05-24,Office Supplies,West,Laptop,4579.76,189.03
+2023-04-22,Technology,South,Chair,4087.45,1467.82
+2023-03-01,Technology,South,Desk,633.7,1937.09
+2023-01-02,Technology,Central,Chair,830.06,428.02
+2023-09-11,Technology,West,Laptop,2680.46,572.22
+2023-05-20,Office Supplies,East,Monitor,1305.74,1611.97
+2023-02-06,Furniture,West,Laptop,2435.81,170.35
+2023-06-09,Office Supplies,Central,Phone,2032.39,-109.05
+2023-01-09,Furniture,Central,Printer,2792.13,1632.72
+2023-08-21,Technology,West,Printer,3759.69,-383.75
+2023-04-09,Office Supplies,West,Chair,3605.91,1049.25
+2023-05-27,Technology,West,Desk,2654.05,904.98
+2023-07-27,Office Supplies,South,Monitor,4129.73,364.8
+2023-05-11,Technology,East,Binder,2211.22,287.97
+2023-06-01,Furniture,West,Printer,4493.9,1429.64
+2023-02-23,Furniture,West,Phone,449.27,-283.94
+2023-04-30,Furniture,West,Chair,4777.83,91.96
+2023-06-10,Office Supplies,Central,Chair,3308.0,1331.12
+2023-04-26,Furniture,Central,Binder,1962.37,870.8
+2023-03-16,Office Supplies,South,Phone,1066.06,-180.03
+2023-04-23,Furniture,East,Desk,2448.0,1705.34
+2023-04-14,Furniture,South,Phone,1053.34,483.62
+2023-09-11,Office Supplies,East,Desk,915.02,1569.67
+2023-08-15,Office Supplies,Central,Phone,3125.02,1469.28
+2023-04-22,Furniture,Central,Phone,2663.12,1061.06
+2023-04-09,Office Supplies,Central,Laptop,3383.47,736.2
+2023-06-02,Furniture,South,Chair,4655.07,1948.88
+2023-07-13,Office Supplies,West,Phone,2708.08,-137.59
+2023-06-12,Technology,West,Binder,2946.57,1312.89
+2023-07-27,Technology,Central,Phone,539.17,-22.02
+2023-06-18,Technology,West,Printer,3616.42,345.66
+2023-06-10,Technology,West,Chair,2059.54,271.75
+2023-03-09,Technology,South,Printer,4885.95,1867.59
+2023-10-16,Furniture,East,Chair,4133.55,1918.39
+2023-10-04,Technology,Central,Printer,2660.16,-42.46
+2023-05-15,Technology,Central,Phone,703.79,-444.91
+2023-07-14,Technology,South,Phone,4311.14,1300.02
+2023-05-08,Technology,South,Laptop,4018.93,544.97
+2023-02-02,Office Supplies,West,Binder,1004.47,-277.9
+2023-06-25,Furniture,Central,Printer,1546.86,1209.39
+2023-01-22,Technology,East,Desk,3987.7,862.76
+2023-08-26,Technology,South,Laptop,1007.62,1951.29
+2023-06-07,Technology,East,Printer,4596.99,68.52
+2023-02-07,Furniture,East,Printer,2180.18,509.94
+2023-08-18,Office Supplies,Central,Laptop,526.49,856.36
+2023-02-20,Furniture,Central,Phone,4097.17,1479.25
+2023-09-21,Office Supplies,South,Printer,1930.2,872.1
+2023-10-10,Technology,Central,Phone,2679.85,1032.25
+2023-01-27,Technology,Central,Laptop,650.29,65.37
+2023-08-14,Furniture,Central,Phone,112.66,1617.3
+2023-10-04,Furniture,East,Chair,3226.13,571.58
+2023-10-13,Office Supplies,South,Desk,2624.36,-147.6
+2023-04-07,Office Supplies,West,Monitor,3008.34,1160.47
+2023-10-11,Furniture,East,Printer,3989.34,40.23
+2023-05-27,Office Supplies,Central,Binder,3268.37,-256.09
+2023-01-04,Furniture,East,Desk,956.39,1654.97
+2023-02-04,Office Supplies,Central,Monitor,1867.79,650.41
+2023-07-11,Furniture,Central,Phone,4538.87,1373.21
+2023-02-18,Furniture,East,Printer,3872.73,226.47
+2023-01-17,Furniture,South,Phone,2827.52,1467.43
+2023-06-21,Office Supplies,Central,Chair,1352.66,-220.16
+2023-08-08,Office Supplies,South,Laptop,1580.1,389.93
+2023-06-07,Office Supplies,West,Printer,3686.59,1945.15
+2023-02-15,Furniture,Central,Monitor,4270.75,1484.97
+2023-01-06,Office Supplies,South,Monitor,3389.98,743.14
+2023-04-09,Office Supplies,South,Chair,4066.7,349.44
+2023-08-21,Furniture,West,Chair,3856.62,1680.34
+2023-02-06,Technology,South,Printer,833.55,862.12
+2023-10-07,Furniture,South,Phone,2177.33,1396.06
+2023-06-30,Office Supplies,West,Binder,849.62,1385.27
+2023-04-05,Furniture,Central,Monitor,1252.65,-455.14
+2023-04-09,Technology,South,Monitor,4359.37,-184.37
+2023-07-07,Furniture,South,Chair,2417.17,1149.07
+2023-04-26,Office Supplies,South,Desk,2723.25,-95.95
+2023-07-10,Technology,East,Chair,974.39,138.73
+2023-09-10,Office Supplies,West,Binder,1630.13,1866.59
+2023-06-10,Technology,East,Phone,1228.21,900.46
+2023-09-13,Technology,West,Phone,1110.31,1376.82
+2023-05-08,Furniture,Central,Desk,3226.01,894.95
+2023-01-18,Furniture,Central,Monitor,1358.73,881.28
+2023-10-08,Office Supplies,South,Chair,3196.88,-264.62
+2023-08-11,Furniture,West,Phone,386.43,359.16
+2023-02-23,Furniture,Central,Binder,794.69,206.08
+2023-02-27,Technology,West,Printer,1445.25,476.82
+2023-06-23,Furniture,Central,Laptop,3025.53,1495.86
+2023-10-07,Technology,East,Laptop,3411.62,429.83
+2023-04-24,Technology,Central,Laptop,2269.31,629.24
+2023-10-15,Technology,East,Monitor,2284.38,493.45
+2023-05-31,Office Supplies,Central,Chair,3650.13,-266.48
+2023-05-07,Office Supplies,South,Desk,177.52,602.68
+2023-06-04,Office Supplies,East,Phone,1771.34,-10.98
+2023-09-30,Technology,Central,Printer,4111.66,-33.19
+2023-04-14,Office Supplies,South,Binder,3055.78,-264.91
+2023-10-26,Office Supplies,East,Printer,1752.41,391.68
+2023-09-03,Furniture,South,Binder,4537.07,1393.7
+2023-06-25,Office Supplies,West,Monitor,3885.85,191.1
+2023-02-08,Office Supplies,West,Chair,1397.99,280.87
+2023-06-19,Technology,East,Laptop,3261.92,1106.69
+2023-09-04,Technology,Central,Chair,3019.18,-10.4
+2023-01-26,Technology,East,Monitor,2065.82,1742.39
+2023-01-13,Technology,South,Desk,1898.08,800.48
+2023-02-05,Technology,Central,Desk,1783.45,619.01
+2023-06-22,Technology,West,Monitor,3124.06,894.55
+2023-01-20,Office Supplies,Central,Binder,2267.81,-84.91
+2023-09-21,Technology,West,Phone,4176.13,1033.68
+2023-05-22,Technology,Central,Phone,3381.05,407.75
+2023-05-23,Furniture,Central,Binder,442.66,1742.97
+2023-04-02,Office Supplies,Central,Desk,3236.82,-77.86
+2023-10-15,Office Supplies,South,Desk,1428.62,767.63
+2023-08-03,Office Supplies,South,Desk,3004.78,995.28
+2023-02-20,Technology,East,Chair,3432.65,-416.54
+2023-06-02,Technology,East,Desk,1231.06,409.23
+2023-07-05,Technology,West,Printer,2338.61,1331.59
+2023-03-04,Furniture,South,Laptop,1032.59,1550.94
+2023-07-09,Technology,West,Desk,356.46,282.9
+2023-05-05,Furniture,East,Binder,1954.53,1496.48
+2023-05-30,Office Supplies,West,Laptop,1878.43,1919.39
+2023-02-27,Technology,East,Chair,4977.85,1642.18
+2023-06-29,Furniture,South,Binder,2287.13,-205.89
+2023-06-19,Furniture,Central,Laptop,1734.49,1349.33
+2023-09-28,Technology,South,Binder,2944.33,299.17
+2023-02-23,Office Supplies,West,Chair,534.96,1971.04
+2023-04-11,Office Supplies,West,Printer,4812.16,713.4
+2023-09-21,Office Supplies,South,Chair,3211.3,-193.92
+2023-02-22,Furniture,South,Chair,3798.71,1312.96
+2023-03-01,Furniture,East,Binder,935.34,307.53
+2023-04-18,Furniture,West,Monitor,2106.44,1992.7
+2023-01-05,Furniture,West,Phone,2171.18,1949.46
+2023-04-13,Office Supplies,South,Desk,4126.85,1140.34
+2023-07-15,Technology,Central,Desk,106.06,-175.43
+2023-09-19,Furniture,West,Printer,1574.18,1217.15
+2023-02-16,Furniture,Central,Printer,4908.06,-267.42
+2023-05-24,Office Supplies,South,Desk,2426.94,-426.59
+2023-09-26,Technology,South,Phone,1974.38,1557.4
+2023-05-04,Technology,East,Desk,687.16,24.38
+2023-04-16,Office Supplies,West,Monitor,4873.41,447.57
+2023-06-07,Office Supplies,Central,Phone,198.13,1933.64
+2023-05-27,Technology,East,Printer,3712.18,342.1
+2023-05-25,Furniture,West,Laptop,3866.14,241.22
+2023-04-30,Technology,East,Binder,1293.92,1795.52
+2023-10-02,Office Supplies,South,Monitor,3390.64,-223.13
+2023-04-02,Furniture,West,Monitor,555.35,1398.96
+2023-02-27,Furniture,East,Printer,1359.53,1970.16
+2023-08-17,Office Supplies,East,Printer,3960.72,1753.24
+2023-04-27,Office Supplies,Central,Chair,4336.96,1129.17
+2023-10-06,Office Supplies,East,Monitor,3081.58,285.15
+2023-05-07,Technology,West,Chair,2583.51,135.8
+2023-05-09,Technology,West,Chair,880.59,1548.14
+2023-02-27,Furniture,Central,Binder,409.23,1699.55
+2023-05-02,Office Supplies,West,Chair,676.48,813.59
+2023-01-01,Furniture,South,Phone,1214.05,110.85
+2023-08-27,Furniture,West,Desk,1774.21,-217.64
+2023-10-17,Furniture,West,Laptop,1966.46,-282.05
+2023-04-06,Furniture,East,Printer,1796.98,1297.69
+2023-05-06,Office Supplies,East,Phone,1271.37,550.3
+2023-04-28,Furniture,West,Laptop,2597.65,1763.4
+2023-02-17,Office Supplies,Central,Monitor,4143.9,1349.18
+2023-03-30,Office Supplies,East,Monitor,1470.55,-21.85
+2023-08-25,Technology,Central,Monitor,4717.7,1034.44
+2023-09-29,Office Supplies,West,Phone,4379.35,588.76
+2023-07-08,Technology,West,Phone,892.64,943.12
+2023-07-11,Office Supplies,South,Printer,3952.75,1345.17
+2023-03-10,Office Supplies,East,Desk,2915.48,1515.49
+2023-10-05,Office Supplies,West,Chair,2876.22,1609.34
+2023-09-04,Technology,South,Monitor,2016.11,134.94
+2023-03-17,Technology,East,Binder,2555.65,-422.21
+2023-06-03,Furniture,West,Desk,2046.18,1348.24
+2023-05-24,Technology,West,Binder,2744.69,-234.14
+2023-03-27,Technology,East,Printer,3176.96,287.3
+2023-07-04,Technology,East,Printer,3404.09,-490.46
+2023-10-12,Technology,East,Printer,2709.16,1204.17
+2023-08-08,Furniture,West,Laptop,3634.97,-82.17
+2023-03-10,Technology,West,Binder,792.26,1138.21
+2023-02-16,Office Supplies,South,Desk,1138.71,1979.36
+2023-04-04,Office Supplies,Central,Desk,4111.8,-318.32
+2023-08-26,Technology,East,Phone,1680.39,-307.3
+2023-07-23,Technology,West,Phone,212.18,350.95
+2023-08-06,Office Supplies,West,Monitor,853.58,1665.97
+2023-02-08,Office Supplies,East,Phone,1195.71,38.82
+2023-04-10,Furniture,Central,Printer,4790.88,400.94
+2023-10-16,Office Supplies,East,Desk,2907.9,-328.74
+2023-09-11,Office Supplies,Central,Binder,4670.38,1407.89
+2023-08-10,Technology,West,Printer,2918.3,520.77
+2023-01-23,Office Supplies,Central,Laptop,2448.84,1398.12
+2023-09-07,Furniture,South,Phone,1637.27,1759.02
+2023-01-10,Office Supplies,West,Printer,3071.22,81.91
+2023-09-03,Technology,South,Printer,782.07,1518.49
+2023-04-10,Technology,East,Laptop,4501.48,-352.27
+2023-10-17,Office Supplies,East,Chair,4163.73,1747.12
+2023-06-29,Technology,East,Desk,1655.9,1126.92
+2023-08-11,Furniture,Central,Binder,4768.71,1685.57
+2023-09-07,Furniture,West,Monitor,4143.48,-499.53
+2023-05-27,Office Supplies,East,Chair,3364.9,-77.3
+2023-04-06,Office Supplies,East,Phone,696.63,474.4
+2023-09-14,Office Supplies,West,Printer,2443.35,448.76
+2023-01-04,Technology,East,Laptop,2579.93,66.83
+2023-01-16,Furniture,South,Laptop,1239.5,454.03
+2023-10-07,Furniture,West,Desk,491.83,-177.88
+2023-09-04,Technology,West,Chair,3905.95,531.9
+2023-09-15,Furniture,West,Monitor,697.97,1505.89
+2023-06-09,Office Supplies,South,Desk,3012.02,697.68
+2023-06-01,Office Supplies,West,Printer,4688.6,-455.0
+2023-06-27,Office Supplies,South,Desk,4392.92,553.61
+2023-06-12,Furniture,West,Binder,1460.99,-432.06
+2023-02-02,Office Supplies,Central,Laptop,4272.1,1915.61
+2023-06-28,Technology,East,Laptop,101.63,-181.37
+2023-04-11,Technology,Central,Phone,186.67,1269.22
+2023-09-25,Furniture,East,Phone,3052.51,1931.94
+2023-03-06,Technology,South,Monitor,1887.51,1565.1
+2023-06-17,Technology,Central,Printer,1993.66,1248.29
+2023-02-12,Furniture,West,Binder,2865.76,1598.65
+2023-02-13,Office Supplies,East,Chair,1039.73,1954.5
+2023-10-12,Office Supplies,East,Desk,1137.6,1053.36
+2023-01-12,Office Supplies,Central,Monitor,2474.55,897.96
+2023-04-05,Furniture,South,Printer,3795.84,1070.6
+2023-09-10,Technology,Central,Phone,3135.54,831.69
+2023-08-30,Office Supplies,South,Desk,1557.04,1087.72
+2023-02-04,Office Supplies,South,Phone,2208.65,624.61
+2023-08-03,Furniture,East,Desk,936.26,46.11
+2023-03-31,Office Supplies,Central,Chair,465.69,-199.38
+2023-09-21,Furniture,Central,Printer,3935.21,-329.15
+2023-04-03,Technology,South,Desk,1400.4,158.29
+2023-03-31,Furniture,Central,Binder,971.06,-384.69
+2023-04-25,Furniture,West,Monitor,3488.93,917.93
+2023-04-15,Furniture,West,Laptop,3128.45,209.57
+2023-07-15,Furniture,Central,Binder,3202.63,1561.34
+2023-04-24,Technology,Central,Binder,1221.58,-314.4
+2023-03-16,Technology,South,Monitor,1239.96,65.88
+2023-08-05,Office Supplies,West,Laptop,1181.93,1325.62
+2023-10-04,Technology,West,Binder,951.39,997.02
+2023-09-06,Technology,East,Desk,3313.05,-338.77
+2023-06-13,Office Supplies,South,Desk,4255.28,1693.1
+2023-07-11,Technology,East,Desk,3649.16,1693.15
+2023-08-15,Furniture,West,Laptop,3981.26,326.02
+2023-06-26,Furniture,South,Binder,2083.51,351.01
+2023-04-09,Office Supplies,Central,Laptop,3304.97,1972.57
+2023-02-05,Office Supplies,South,Desk,1835.76,1065.44
+2023-04-06,Office Supplies,Central,Monitor,2674.97,828.29
+2023-06-01,Furniture,Central,Binder,2460.01,1595.38
+2023-05-31,Technology,South,Binder,966.75,213.23
+2023-07-09,Furniture,Central,Phone,1996.69,572.96
+2023-08-12,Office Supplies,East,Phone,4822.73,169.44
+2023-02-06,Technology,West,Chair,1318.04,1472.9
+2023-09-25,Technology,Central,Printer,755.64,933.37
+2023-07-02,Furniture,East,Phone,2151.05,1147.06
+2023-01-13,Office Supplies,Central,Laptop,3972.65,130.77
+2023-10-06,Furniture,West,Phone,2952.53,50.56
+2023-08-05,Technology,East,Chair,3436.78,720.94
+2023-10-13,Furniture,West,Binder,1029.5,1343.91
+2023-09-30,Furniture,West,Chair,3132.85,813.1
+2023-03-03,Office Supplies,East,Binder,1685.15,-418.39
+2023-03-25,Office Supplies,East,Monitor,4188.09,1671.38
+2023-08-05,Technology,East,Monitor,3183.56,-338.28
+2023-07-06,Furniture,South,Binder,1074.4,1889.56
+2023-01-19,Furniture,East,Printer,416.62,-437.15
+2023-06-26,Furniture,East,Phone,308.9,1236.13
+2023-04-10,Technology,East,Laptop,1919.9,-294.48
+2023-08-21,Technology,East,Laptop,1402.67,1776.69
+2023-03-17,Office Supplies,Central,Desk,3265.84,661.08
+2023-09-22,Office Supplies,South,Binder,2546.74,-156.19
+2023-10-11,Office Supplies,West,Laptop,1403.49,352.04
+2023-07-25,Furniture,East,Printer,831.27,-87.94
+2023-08-11,Furniture,Central,Binder,723.28,-73.55
+2023-02-21,Office Supplies,Central,Printer,4336.84,1870.27
+2023-05-24,Furniture,Central,Laptop,1293.04,613.12
+2023-03-10,Office Supplies,West,Laptop,3293.38,1472.01
+2023-04-09,Technology,East,Desk,4072.36,1099.01
+2023-01-25,Office Supplies,South,Laptop,3109.0,1191.07
+2023-02-22,Technology,South,Binder,4311.87,-170.77
+2023-05-31,Furniture,Central,Monitor,2022.73,85.46
+2023-05-24,Office Supplies,West,Binder,4785.49,1466.88
+2023-02-26,Furniture,West,Binder,752.41,1926.92
+2023-02-08,Technology,West,Desk,600.53,156.69
+2023-04-19,Technology,South,Desk,3327.59,178.92
+2023-06-30,Technology,Central,Laptop,4719.87,682.24
+2023-02-11,Furniture,East,Chair,4063.53,1959.6
+2023-07-05,Furniture,South,Chair,474.44,172.4
+2023-08-11,Furniture,Central,Desk,1468.9,517.43
+2023-05-02,Furniture,Central,Laptop,4658.56,1728.7
+2023-05-13,Technology,East,Chair,1339.99,-492.7
+2023-06-12,Technology,East,Laptop,3927.74,-400.59
+2023-08-03,Office Supplies,East,Laptop,4143.15,1010.18
+2023-08-09,Office Supplies,West,Laptop,2527.72,1768.45
+2023-08-23,Furniture,East,Phone,1993.11,97.14
+2023-05-26,Technology,Central,Binder,2305.61,674.1
+2023-08-27,Technology,East,Laptop,1212.13,626.16
+2023-03-17,Technology,Central,Phone,4458.02,682.43
+2023-01-09,Office Supplies,South,Desk,2308.04,1056.3
